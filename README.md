@@ -4,7 +4,8 @@ A Java Swing educational game. Balloons carrying letters (a–z, A–Z) and digi
 
 ## Status
 - Level 1 (letters and digits): complete
-- Level 2 and Level 3: planned
+- Level 2 (words):complete
+- Level 3 (math):complete
 
 ## How to run
 1. Open the project in IntelliJ IDEA (JDK 17 or newer).
